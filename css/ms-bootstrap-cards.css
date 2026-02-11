@@ -1,0 +1,14 @@
+.card-header {
+  display: grid;
+  place-items: center;
+  font-size: 4rem;
+  padding: 1.5rem 1rem !important;
+  box-sizing: border-box;
+  background: var(--clr-primary-medium) !important;
+  color: #fff !important;
+}
+
+.card-body {
+  color: #525252 !important;
+}
+/*# sourceMappingURL=css/maps/ms-bootstrap-cards.css.map */

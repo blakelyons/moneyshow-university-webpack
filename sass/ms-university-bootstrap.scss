@@ -1,0 +1,26 @@
+// Override Bootstrap's default variables here
+$primary: #00b98c !default; // Custom primary color
+$primary-dark: #1e836a !default; // Custom primary dark color
+$secondary: #6c757d !default; // Custom secondary color
+$success: #28a745 !default; // Custom success color
+
+$body-bg: #fff !default;
+$body-color: #525252 !default;
+
+.bg--primary-dark {
+    background: $primary-dark;
+}
+
+:root {
+    --clr-primary: $primary;
+    --clr-secondary: $secondary;
+    --clr-success: $success;
+
+    --bs-heading-color: #000 !important;
+}
+
+@import "ms-bootstrap-buttons";
+@import "ms-bootstrap-cards";
+
+// Import Bootstrap's SASS files - This Must be at the end of the file
+@import "../node_modules/bootstrap/scss/bootstrap";

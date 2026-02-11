@@ -1,0 +1,315 @@
+@import "ms-university-bootstrap";
+
+:root {
+    --ff-heading: "Raleway", sans-serif;
+    --ff-body: "Lato", sans-serif;
+
+    --clr-primary-medium: #009d7d;
+    --clr-dark-gray: #525252;
+}
+
+img.full-width {
+    width: 100%;
+    max-height: 45vh;
+    object-fit: cover;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    text-wrap: balance;
+}
+
+body {
+    font-family: var(--ff-body);
+}
+
+.background-image {
+    display: block;
+    width: 100%;
+    height: 100lvh;
+
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-image: url("../images/msu-hero-bg.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-color: $primary;
+    z-index: -1;
+}
+
+main {
+    background-color: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--ff-heading);
+    color: var(--clr-primary-medium);
+}
+
+.btn {
+    border-radius: 0 !important;
+
+    &.btn-primary {
+        color: #fff;
+    }
+
+    &.btn-xl {
+        padding-inline: 2rem;
+        font-size: 1.25rem;
+    }
+}
+
+.bg-primary-medium {
+    background-color: var(--clr-primary-medium);
+}
+
+.position--relative {
+    position: relative;
+}
+
+.position--absolute {
+    position: absolute;
+}
+
+.text-wrap--balance {
+    text-wrap: balance;
+}
+
+.text-wrap--pretty {
+    text-wrap: pretty;
+}
+
+.text-primary-dark {
+    color: $primary-dark !important;
+}
+
+.text-dark-gray {
+    color: var(--clr-dark-gray) !important;
+}
+
+.text-uppercase {
+    text-transform: uppercase;
+}
+
+.overflow--clip {
+    overflow: clip;
+}
+
+.font-weight-400 {
+    font-weight: 500;
+}
+
+.font-weight-500 {
+    font-weight: 500;
+}
+
+.font-weight-600 {
+    font-weight: 600;
+}
+
+.font-weight-700 {
+    font-weight: 700;
+}
+
+.pad-left-md {
+    padding-left: 2.5rem;
+}
+
+.pad-right-md {
+    padding-right: 2.5rem;
+}
+
+.pad-left-lg {
+    padding-left: 3.5rem;
+}
+
+.pad-right-lg {
+    padding-right: 3.5rem;
+}
+
+@import "ms-hero";
+@import "speech-bubble";
+
+// Main Content
+// ==========================================================
+
+.money-hands {
+    display: none;
+    position: absolute;
+    right: 0;
+    max-width: 517px;
+
+    svg {
+        width: 100%;
+        height: auto;
+    }
+
+    @media screen and (min-width: 63em) {
+        display: block;
+    }
+}
+
+// About
+// ==========================================================
+.date-time-mobile {
+    display: none;
+}
+@media screen and (max-width: 768px) {
+    .date-time-desktop {
+        display: none;
+    }
+    .date-time-mobile {
+        display: block;
+    }
+}
+
+// Who Should Attend
+// ==========================================================
+.who-should-attend {
+    img {
+        width: clamp(100%, 50vw, 600px);
+    }
+
+    @media screen and (max-width: 63em) {
+        .who-should-attend__media {
+            text-align: center;
+        }
+        p {
+            text-align: center;
+        }
+    }
+}
+
+// Check Icon List
+// ==========================================================
+.check-icon-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1rem;
+
+        .check-icon {
+            font-size: 1.5rem;
+            margin-right: 0.75rem;
+            color: $primary;
+        }
+    }
+
+    @media screen and (max-width: 63em) {
+        li {
+            width: 100%;
+            text-align: center;
+            justify-content: center;
+            display: grid;
+            place-items: center;
+            gap: 1.5rem;
+        }
+    }
+}
+
+// Parallax Section
+// ==========================================================
+.parallax-image-ribbon {
+    overflow: hidden; /* Prevents overflow, use 'hidden' instead of 'clip' */
+    position: relative;
+    height: 290px;
+    margin-top: 3.5rem;
+    margin-bottom: 3.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    .parallax__container {
+        width: 100%;
+        height: 100%;
+        position: relative; /* Ensures correct position of child elements */
+        --bs-gutter-x: 0;
+    }
+
+    img {
+        width: 100%;
+        height: 150%; /* Increase height for stronger parallax effect */
+        object-fit: cover;
+        position: absolute; /* Makes the image move independently */
+        top: 0;
+        left: 0;
+    }
+}
+
+// CTA Cards
+// ==========================================================
+.msu-cta-cards {
+    .card {
+        min-height: 380px;
+    }
+}
+
+// Image Ribbon
+// ==========================================================
+.image-ribbon {
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+// Featured Speakers
+// ==========================================================
+.featured-speakers {
+    background-image: url("../images/msu-hero-bg.jpg");
+    background-color: $primary-dark;
+
+    @media screen and (min-width: 63em) {
+        background-size: cover;
+        background-position: center;
+    }
+    color: #fff;
+
+    .speaker {
+        img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+
+            @media screen and (max-width: 63em) {
+                max-width: 200px;
+            }
+        }
+    }
+    .speaker-name {
+        font-weight: 700;
+        color: $primary-dark;
+    }
+    .speaker-company {
+        font-size: 1rem;
+    }
+
+    @media screen and (max-width: 63em) {
+        .col {
+            text-align: center;
+        }
+    }
+}
